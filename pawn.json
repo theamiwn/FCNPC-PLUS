@@ -1,0 +1,22 @@
+{
+  "entry": "FCNPC-PLUS",
+  "name": "FCNPC-PLUS",
+  "version": "1.0.0",
+  "description": "Completely new SA-MP NPC plugin rewrite with AI brains, combat, vehicle intelligence and emotes",
+  "license": "MIT",
+  "contributors": [
+    {
+      "name": "The Amiwn"
+    }
+  ],
+  "dependencies": {},
+  "resources": [
+    {
+      "name": "FCNPC-PLUS",
+      "version": "1.0.0",
+      "side": "server",
+      "type": "include",
+      "path": "sampsvr_files/*.inc"
+    }
+  ]
+}

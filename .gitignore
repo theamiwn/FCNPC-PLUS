@@ -1,0 +1,29 @@
+# Build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+build/
+install_manifest.txt
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+
+# SA-MP server local test folder
+sampsvr_files/server.cfg
+sampsvr_files/*.log
+sampsvr_files/scriptfiles/
